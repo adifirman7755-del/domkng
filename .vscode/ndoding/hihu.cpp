@@ -12,7 +12,7 @@ int linearSearch(int arr[], int size, int target) {
 
 int main() {
     int arr[] = {5, 3, 8, 4, 2};
-    int target = 4;
+    int target = 3;
     int result = linearSearch(arr, 5, target);
     if (result != -1) {
         cout << "Elemen ditemukan di indeks: " << result << endl;
